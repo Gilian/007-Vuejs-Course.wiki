@@ -1,5 +1,8 @@
 A directive replaces the attributes inside the HTML elements.
 
+When calling a function you can simply pass arguments by putting them in () brackets. To access the event variable use $event.
+
 Here are some special ones:
 * v-once: protects the DOM element from being rerendered
 * v-html: renders the html syntax
+* v-on: acts like an event listener. i.e. v-on:click
